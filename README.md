@@ -54,4 +54,19 @@ Create backend/.env using backend/.env.example as reference.
 
 ## Docker
 
-Docker development setup is currently pending.
+Start all services (Frontend, Backend, and MongoDB) using Docker Compose:
+
+```bash
+docker compose up --build
+```
+
+Services:
+- Frontend: http://localhost:5173
+- Backend API: http://localhost:5000/api/health
+- MongoDB: mongodb://localhost:27017/mern_project
+
+To stop and remove containers:
+
+```bash
+docker compose down
+```
